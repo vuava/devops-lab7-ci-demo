@@ -1,0 +1,4 @@
+Họ và tên: Vừ A Vả
+MSSV: DTC235180211
+Môn học: Vận hành và Bảo trì Phần mềm (DevOps)
+Bài thực hành: Lab 7 - Triển khai CI Pipeline với Jenkins, Nexus & SonarQube
